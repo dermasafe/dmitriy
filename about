@@ -1,0 +1,179 @@
+[pl_post_props pagelayer-id="73ay2c7k4nf5yra7"  post_title="About us" post_name="about" featured_image="" ele_bg_hover_delay="400" post_excerpt="" post_status="publish"]
+[/pl_post_props]
+[pl_row pagelayer-id="ovnpvqu3njpck0ly"  stretch="auto" col_gap="10" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400" ele_margin="70px,0px,0px,0px"]
+[pl_col pagelayer-id="rdcwscblr5b1ahqp"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400"]
+[pl_post_title pagelayer-id="fleks6m2hha726qe"  title_color="#3ad88fff" typo=",50,,700,,,Solid,,,," ele_bg_hover_delay="400" align="center"]
+[/pl_post_title]
+[pl_text pagelayer-id="ojrpw8sisiltz3j3"  ele_bg_hover_delay="400"]
+
+
+
+<p style="text-align: center;">Get to Know Us Better</p>[/pl_text]
+[/pl_col]
+[/pl_row]
+[pl_row pagelayer-id="j7ia3isxpa8wy88q"  stretch="auto" col_gap="10" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400"]
+[pl_col pagelayer-id="zkkdd0ma6r8g1lqc"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="4"]
+[pl_heading pagelayer-id="1nzxrpbnazkh853x"  heading_state="normal" color="#111111ff" ele_bg_hover_delay="400" heading_typo=",,,,,,Solid,,Capitalize,,"]
+
+
+
+<h2>Our History</h2>[/pl_heading]
+[pl_divider pagelayer-id="ohrx8nuyyw9zhybh"  divider_style="solid" divider_color="#3ad88fff" divider_weight="2" divider_widht="100" divider_gap="1" divider_alignment="left" ele_bg_hover_delay="400"]
+[/pl_divider]
+[pl_text pagelayer-id="w0uess888jayvycz"  ele_bg_hover_delay="400"]
+
+
+
+<p>I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you. I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</p>[/pl_text]
+[/pl_col]
+[pl_col pagelayer-id="q9acg5gh4wndb69h"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="4"]
+[pl_heading pagelayer-id="583r7qiplzdavmzx"  heading_state="normal" color="#111111ff" ele_bg_hover_delay="400" heading_typo=",,,,,,Solid,,Capitalize,,"]
+
+
+
+<h2>Our Vision</h2>[/pl_heading]
+[pl_divider pagelayer-id="6w8n2jfwnrfniakd"  divider_style="solid" divider_color="#3ad88fff" divider_weight="2" divider_widht="100" divider_gap="1" divider_alignment="left" ele_bg_hover_delay="400"]
+[/pl_divider]
+[pl_text pagelayer-id="rbp00k62aath96zr"  ele_bg_hover_delay="400"]
+
+
+
+<p>I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you. I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</p>[/pl_text]
+[/pl_col]
+[pl_col pagelayer-id="zfiu1tr7jiks3994"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="4"]
+[pl_heading pagelayer-id="rao46a7aehnk0ldg"  heading_state="normal" color="#111111ff" ele_bg_hover_delay="400" heading_typo=",,,,,,Solid,,Capitalize,,"]
+
+
+
+<h2>Our Future</h2>[/pl_heading]
+[pl_divider pagelayer-id="5u7weyhdt52t14br"  divider_style="solid" divider_color="#3ad88fff" divider_weight="2" divider_widht="100" divider_gap="1" divider_alignment="left" ele_bg_hover_delay="400"]
+[/pl_divider]
+[pl_text pagelayer-id="5414pumeujuj5v40"  ele_bg_hover_delay="400"]
+
+
+
+<p>I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you. I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</p>[/pl_text]
+[/pl_col]
+[/pl_row]
+[pl_row pagelayer-id="p48t4zlehnzqdvr9"  stretch="auto" col_gap="9" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400" ele_margin="70px,0px,0px,0px" ele_padding="70px,0px,70px,0px" parallax_img="http://sitepad.local/site-data/plugins/pagelayer-pro/images/default-image.png" ele_bg_type="image" ele_bg_img="{{theme_url}}/images/register.jpg"]
+[pl_col pagelayer-id="vuszmbedohfdo28g"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="12"]
+[pl_heading pagelayer-id="naom8v2bi08h2gkn"  heading_state="normal" color="#fefefeff" ele_bg_hover_delay="400" heading_typo=",32,,500,,,Solid,,,," align="center"]
+
+
+
+<h3>WHY CHOOSE US?</h3>[/pl_heading]
+[pl_text pagelayer-id="0fwqxmk8wae3j3rs"  ele_bg_hover_delay="400"]
+
+
+
+<p style="text-align: center;"><span style="color: rgb(255, 255, 255);">Go to SitePad Editor to add your own text and edit me.</span></p>[/pl_text]
+[pl_inner_row pagelayer-id="ybhbpmw3w9w54yrw"  stretch="auto" col_gap="10" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400"]
+[pl_inner_col pagelayer-id="iweclu3yhyqot0mz"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="4"]
+[pl_text pagelayer-id="m7nuk94roewnlbc1"  ele_bg_hover_delay="400" ele_padding="25px,25px,25px,25px" border_type="solid" border_width="3px,3px,3px,3px" border_color="#908383ff" border_radius="5px,5px,5px,5px"]
+
+
+
+<h1><span style="color: #3AD88F;">1</span></h1>
+<h6><span style="color: rgb(255, 255, 255); font-size: x-large;">Serious Savings</span></h6>
+<p><span style="color: rgb(255, 255, 255);">I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</span></p>[/pl_text]
+[/pl_inner_col]
+[pl_inner_col pagelayer-id="d89umw0jgjf4gtv1"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="4"]
+[pl_text pagelayer-id="pz7assqatea2ej91"  ele_bg_hover_delay="400" ele_padding="25px,25px,25px,25px" border_type="solid" border_width="3px,3px,3px,3px" border_color="#908383ff" border_radius="5px,5px,5px,5px"]
+
+
+
+<h1><span style="color: #3AD88F;">2</span></h1>
+<h6><span style="color: rgb(255, 255, 255); font-size: x-large;">Best Interest Rates
+</span></h6>
+<p><span style="color: rgb(255, 255, 255);">I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</span></p>[/pl_text]
+[/pl_inner_col]
+[pl_inner_col pagelayer-id="mgh71va0syigghiz"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="4"]
+[pl_text pagelayer-id="4n4le6ppc92clnlx"  ele_bg_hover_delay="400" ele_padding="25px,25px,25px,25px" border_type="solid" border_width="3px,3px,3px,3px" border_color="#908383ff" border_radius="5px,5px,5px,5px"]
+
+
+
+<h1><span style="color: #3AD88F;">3</span></h1>
+<h6><span style="color: rgb(255, 255, 255); font-size: x-large;">Easy Process</span></h6>
+<p><span style="color: rgb(255, 255, 255);">I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</span></p>[/pl_text]
+[/pl_inner_col]
+[/pl_inner_row]
+[/pl_col]
+[/pl_row]
+[pl_row pagelayer-id="8k3guoydiayou1it"  stretch="auto" col_gap="10" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400" ele_bg_type="color" ele_bg_color="#f2f3f8ff" ele_padding="70px,0px,70px,0px"]
+[pl_col pagelayer-id="x6frdf10907h6mao"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400"]
+[pl_heading pagelayer-id="8i3k0ezllgsrlgwi"  heading_state="normal" color="#111111ff" ele_bg_hover_delay="400" align="center"]
+
+
+
+<h2>MEET OUR TEAM</h2>[/pl_heading]
+[pl_text pagelayer-id="4l3tqkr5jnqi4hcb"  ele_bg_hover_delay="400"]
+
+
+
+<p style="text-align: center;">If you are facing any Financial problem then please contact us.</p>[/pl_text]
+[pl_inner_row pagelayer-id="ldgjjzep2j0pqrn2"  stretch="auto" col_gap="10" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400"]
+[pl_inner_col pagelayer-id="ov5rglu764meg8st"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="3"]
+[pl_service pagelayer-id="c36fgf6owglj9xri"  service_image="{{theme_url}}/images/expert1.jpg" service_image_size="full" service_alignment="top" service_vertical_alignment="top" img_bor_state="normal" img_filter="0,100,100,0,0,100,100" img_transition="400" img_filter_hover="0,100,100,0,0,100,100" service_heading="Amelie Oliver" service_title_spacing="22,0,10,0" heading_state="normal" service_heading_color="#3ad88fff" service_heading_typo=",22,,600,,,Solid,,,," heading_transition="400" service_text_alignment="center" service_btn_hover_delay="400" ele_bg_hover_delay="400" service_content_spacing="0,0,25,0" ele_bg_type="color" ele_bg_color="#ffffffff"]
+
+
+
+<p>Manager</p>[/pl_service]
+[/pl_inner_col]
+[pl_inner_col pagelayer-id="l0kkkhb47iw65ul7"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="3"]
+[pl_service pagelayer-id="goa5rrci49j95y9u"  service_image="{{theme_url}}/images/expert2.jpg" service_image_size="full" service_alignment="top" service_vertical_alignment="top" img_bor_state="normal" img_filter="0,100,100,0,0,100,100" img_transition="400" img_filter_hover="0,100,100,0,0,100,100" service_heading="Francis Burns" service_title_spacing="22,0,10,0" heading_state="normal" service_heading_color="#3ad88fff" service_heading_typo=",22,,600,,,Solid,,,," heading_transition="400" service_text_alignment="center" service_btn_hover_delay="400" ele_bg_hover_delay="400" service_content_spacing="0,0,25,0" ele_bg_type="color" ele_bg_color="#ffffffff"]
+
+
+
+<p>Cashier</p>[/pl_service]
+[/pl_inner_col]
+[pl_inner_col pagelayer-id="x1d8186wmrjt8bsg"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="3"]
+[pl_service pagelayer-id="y5ssfyv9pyvuew51"  service_image="{{theme_url}}/images/expert3.jpg" service_image_size="full" service_alignment="top" service_vertical_alignment="top" img_bor_state="normal" img_filter="0,100,100,0,0,100,100" img_transition="400" img_filter_hover="0,100,100,0,0,100,100" service_heading="Martha Robson" service_title_spacing="22,0,10,0" heading_state="normal" service_heading_color="#3ad88fff" service_heading_typo=",22,,600,,,Solid,,,," heading_transition="400" service_text_alignment="center" service_btn_hover_delay="400" ele_bg_hover_delay="400" service_content_spacing="0,0,25,0" ele_bg_type="color" ele_bg_color="#ffffffff"]
+
+
+
+<p>Cashier</p>[/pl_service]
+[/pl_inner_col]
+[pl_inner_col pagelayer-id="lyjswvekevkcoocl"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="3"]
+[pl_service pagelayer-id="thn9g1ruoikb1oe3"  service_image="{{theme_url}}/images/expert4.jpg" service_image_size="full" service_alignment="top" service_vertical_alignment="top" img_bor_state="normal" img_filter="0,100,100,0,0,100,100" img_transition="400" img_filter_hover="0,100,100,0,0,100,100" service_heading="Gerry Colman" service_title_spacing="22,0,10,0" heading_state="normal" service_heading_color="#3ad88fff" service_heading_typo=",22,,600,,,Solid,,,," heading_transition="400" service_text_alignment="center" service_btn_hover_delay="400" ele_bg_hover_delay="400" service_content_spacing="0,0,25,0" ele_bg_type="color" ele_bg_color="#ffffffff"]
+
+
+
+<p>Clerk</p>[/pl_service]
+[/pl_inner_col]
+[/pl_inner_row]
+[/pl_col]
+[/pl_row]
+[pl_row pagelayer-id="nq374ez3jvyqhwal"  stretch="auto" col_gap="10" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400" ele_margin="70px,0px,70px,0px"]
+[pl_col pagelayer-id="2pvmvz2b0ynn1c11"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400"]
+[pl_heading pagelayer-id="3e0iqsyi2rp0o0mh"  heading_state="normal" color="#111111ff" ele_bg_hover_delay="400" align="center"]
+
+
+
+<h2>DO YOU HAVE ANY QUESTIONS?
+</h2>[/pl_heading]
+[pl_text pagelayer-id="psivotpoq94ufw1v"  ele_bg_hover_delay="400"]
+
+
+
+<p style="text-align: center;">This is just a placeholder, Go to SitePad Editor to add your own text and edit me.</p>[/pl_text]
+[pl_accordion pagelayer-id="wxbpp1btyiv590a8"  icon="far fa-plus-square" active_icon="far fa-minus-square" icon_align="right" icon_padding="10" tabs_color="#ffffffff" tabs_bg_color="#131313ff" tabs_active_color="#ffffffff" tabs_active_bg_color="#3ad88fff" tab_padding="20" tabs_content_bg_color="#fff" ele_bg_hover_delay="400" acc_space="10" acc_border_type="solid" acc_border_color="#3ad88fff" acc_border_width="2,2,2,2" ele_padding="0%,8%,0%,8%"]
+[pl_accordion_item pagelayer-id="orhzuirwtgyx6bek"  title="What is Responsive Design?" ele_bg_hover_delay="400"]
+
+
+<br /><p>Lorem ipsum dolor sit amet, maecenas eget vestibulum justo imperdiet, wisi risus purus augue vulputate voluptate neque, curabitur dolor libero sodales vitae elit massa. Lorem ipsum dolor sit amet, maecenas eget vestibulum justo imperdiet.</p>
+<br />
+<p>Nunc eu nibh vel augue mollis tincidunt id efficitur tortor. Sed pulvinar est sit amet tellus iaculis hendrerit. Mauris justo erat, rhoncus in arcu at, scelerisque tempor erat.</p><br />[/pl_accordion_item]
+[pl_accordion_item pagelayer-id="2bzr261y84d67vdv"  title="What are latest UX Developments?" ele_bg_hover_delay="400"]
+
+
+<br><p>Nunc eu nibh vel augue mollis tincidunt id efficitur tortor. Sed pulvinar est sit amet tellus iaculis hendrerit. Mauris justo erat, rhoncus in arcu at, scelerisque tempor erat. Lorem ipsum dolor sit amet, maecenas eget vestibulum justo imperdiet, wisi risus purus augue vulputate voluptate neque, curabitur dolor libero sodales vitae elit massa. Lorem ipsum dolor sit amet, maecenas eget vestibulum justo imperdiet.</p><br />
+[/pl_accordion_item]
+[pl_accordion_item pagelayer-id="2muzd3509i5wbm64"  title="What things about Social Media will be discussed?" ele_bg_hover_delay="400"]
+
+
+<br><p>Aenean vulputate finibus justo et feugiat. Ut turpis lacus, dapibus quis justo id, porttitor tempor justo. Quisque ut libero sapien. Integer tellus nisl, efficitur sed dolor at, vehicula finibus massa.</p>
+<br>
+<p>Lorem ipsum dolor sit amet, maecenas eget vestibulum justo imperdiet, wisi risus purus augue vulputate voluptate neque, curabitur dolor libero sodales vitae elit massa. Lorem ipsum dolor sit amet, maecenas eget vestibulum justo imperdiet</p><br>[/pl_accordion_item]
+[/pl_accordion]
+[/pl_col]
+[/pl_row]

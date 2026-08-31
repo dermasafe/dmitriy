@@ -1,0 +1,38 @@
+[pl_row pagelayer-id="hie102wwz9b5qjq2"  stretch="auto" col_gap="10" width_content="auto" row_height="default" column_pos="default" content_pos="default" overlay_hover_delay="400" row_shape_top_color="#fff" row_shape_top_width="100" row_shape_top_height="100" row_shape_bottom_color="#fff" row_shape_bottom_width="100" row_shape_bottom_height="100" ele_bg_hover_delay="400" ele_margin="70px,0px,70px,0px"]
+[pl_col pagelayer-id="3wrcfrg6j4gbtguz"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="8" ele_padding="0px,0px,0px,0px"]
+[pl_heading pagelayer-id="3q7vofm7ggppqdjl"  heading_state="normal" color="#111111ff" ele_bg_hover_delay="400"]
+
+<h2>YOU CAN CONTACT US</h2>[/pl_heading]
+[pl_text pagelayer-id="e2qlr1dxpa1bi8uy"  ele_bg_hover_delay="400"]
+
+<p>I’m a paragraph. Go to SitePad Editor to add your own text and edit me. I’m a great place for you to tell a story and let your users know a little more about you.</p>[/pl_text]
+[pl_contact pagelayer-id="2udkpnpeakg442q0"  form="contact-form" name="Contact Form" form_position="default" space_label=",,10," input_padding="10,10" radio_padding="10,10" field_hover_delay="400" submit="Send Message" type="pagelayer-btn-custom" size="pagelayer-btn-small" btn_hover_delay="400" icon_position="pagelayer-btn-icon-left" icon_spacing="5" ele_bg_hover_delay="400" btn_bg_color="#3ad88fff" btn_color="#ffffff" btn_border_type="solid" btn_border_color="#3ad88fff" btn_bor_hover="hover" btn_hover="hover" btn_color_hover="#101211ff" btn_bg_color_hover="#00ccff00" form_input_bg=" " field_border_type="solid" field_border_color="#e1e2e5ff" field_state="focus" field_border_type_focus="solid" field_border_color_focus="#3ad88fff" btn_border_type_hover="solid" btn_border_color_hover="#42414f" btn_border_width_hover="2,2,2,2" btn_border_radius_hover="25,25,25,25" btn_border_radius="25,25,25,25" btn_border_width="2,2,2,2"]
+[pl_contact_item pagelayer-id="243qh7nk7az6ku7s"  label_name="Name" field_type="text" values="One
+Two" field_name="name" field_width="100" space_between=",,10," ele_bg_hover_delay="400" label_as_holder="true"]
+[/pl_contact_item]
+[pl_contact_item pagelayer-id="fuw54q6ghilfvmaa"  label_name="Email" field_type="email" values="One
+Two" field_name="email" field_width="100" space_between=",,10," ele_bg_hover_delay="400" label_as_holder="true"]
+[/pl_contact_item]
+[pl_contact_item pagelayer-id="41trl9a237bw0dyi"  label_name="Subject" field_type="text" values="One
+Two" field_name="subject" field_width="100" space_between=",,10," ele_bg_hover_delay="400" label_as_holder="true"]
+[/pl_contact_item]
+[pl_contact_item pagelayer-id="6ptlwq0d2c4l027g"  label_name="Message" field_type="textarea" values="One
+Two" field_name="message" field_width="100" space_between="0,0,0,0" ele_bg_hover_delay="400" label_as_holder="true" textarea_rows="6"]
+[/pl_contact_item]
+[/pl_contact]
+[/pl_col]
+[pl_col pagelayer-id="kuxn25bfdz0iuq23"  widget_space="15" overlay_hover_delay="400" ele_bg_hover_delay="400" col="4" ele_padding="0px,0px,0px,0px"]
+[pl_google_maps pagelayer-id="ag4x2k8712znieih"  zoom="10" height="300" ele_bg_hover_delay="400"]
+
+New York, New York, USA[/pl_google_maps]
+[pl_heading pagelayer-id="cjeewyqo0m2z00kk"  heading_state="normal" color="#111111ff" ele_bg_hover_delay="400"]
+
+<h2>INFORMATION</h2>[/pl_heading]
+[pl_address pagelayer-id="GOZZlhGhmDSC52qm"  icon="" ele_bg_hover_delay="400" color="#7c8183ff" typography=",14,,,,,Solid,,,,"]
+[/pl_address]
+[pl_phone pagelayer-id="grGaHbmOk7C90tXE"  icon="" ele_bg_hover_delay="400" color="#7c8183ff" typography=",14,,,,,Solid,,,,"]
+[/pl_phone]
+[pl_email pagelayer-id="gAJPq0wnwBojfEMq"  icon="" ele_bg_hover_delay="400" color="#7c8183ff" typography=",14,,,,,Solid,,,,"]
+[/pl_email]
+[/pl_col]
+[/pl_row]

@@ -1,0 +1,7 @@
+User-agent: *
+
+Disallow: /site-admin/
+
+Allow: /
+
+Sitemap: https://scrup.art/image-sitemap.xml

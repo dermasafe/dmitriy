@@ -1,0 +1,6 @@
+2025-12-17T08:51:18+00:00 CRITICAL Out of memory (allocated 38273024) (tried to allocate 139264 bytes) in /var/softaculous/sitepad/editor/site-inc/wp-db.php on line 2008
+
+2025-12-17T12:39:57+00:00 CRITICAL Out of memory (allocated 6815744) (tried to allocate 65536 bytes) in /var/softaculous/sitepad/editor/site-inc/wp-db.php on line 2008
+
+2025-12-17T12:40:05+00:00 CRITICAL Out of memory (allocated 4718592) (tried to allocate 65536 bytes) in /var/softaculous/sitepad/editor/site-inc/wp-db.php on line 2008
+
